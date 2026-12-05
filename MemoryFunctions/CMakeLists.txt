@@ -1,3 +1,2 @@
-add_library(MemoryFunctions ReadingMemory.cpp WritingMemory.cpp)
-install(TARGETS MemoryFunctions DESTINATION lib)
-install(FILES MemoryFunctions.hpp DESTINATION include)
+add_library(MemoryFunctions STATIC MemoryFunctions.cpp)
+target_include_directories(MemoryFunctions PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
